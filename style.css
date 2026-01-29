@@ -1,0 +1,58 @@
+section .cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+.card {
+  background-color: white;
+  padding: 29px;
+  border-radius: 12px;
+  border:2px solid  rgb(247, 233, 233);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+@media (max-width:900px){
+     section .cards-container{
+        grid-template-columns: repeat(2,1fr);
+        gap:15px;
+    }
+    .card{
+        width: 500px;
+    }
+}
+@media (max-width:600px){
+      
+    section .cards-container{
+        grid-template-columns: 1fr;
+        gap:25px;
+    }
+    .card{
+        width: 300px;
+    }
+}
+
+section{
+
+    max-width: 1300px;;
+    margin-top:0 auto;
+    padding: 40px 20px;
+}
+
